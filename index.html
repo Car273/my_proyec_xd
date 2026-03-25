@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Servidores Web</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px;
+            background: rgba(0,0,0,0.3);
+        }
+
+        header h1 {
+            font-size: 40px;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            text-align: center;
+            background: #111;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00d4ff;
+        }
+
+        .container {
+            padding: 30px;
+        }
+
+        section {
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 15px;
+            transition: transform 0.3s;
+        }
+
+        section:hover {
+            transform: scale(1.03);
+        }
+
+        h2 {
+            margin-bottom: 10px;
+            color: #00d4ff;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #000;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌐 Servidores Web</h1>
+    <p>Conceptos básicos y funcionamiento</p>
+</header>
+
+<nav>
+    <a href="#tipos">Tipos</a>
+    <a href="#hardware">Hardware</a>
+    <a href="#software">Software</a>
+    <a href="#trabajo">Funcionamiento</a>
+</nav>
+
+<div class="container">
+
+    <section id="tipos">
+        <h2>🧩 Tipos de Servidores Web</h2>
+        <ul>
+            <li>Apache</li>
+            <li>Nginx</li>
+            <li>Microsoft IIS</li>
+            <li>LiteSpeed</li>
+        </ul>
+    </section>
+
+    <section id="hardware">
+        <h2>💻 Hardware</h2>
+        <ul>
+            <li>Procesador (CPU)</li>
+            <li>Memoria RAM</li>
+            <li>Disco duro (SSD recomendado)</li>
+            <li>Tarjeta de red</li>
+        </ul>
+    </section>
+
+    <section id="software">
+        <h2>⚙️ Software</h2>
+        <ul>
+            <li>Sistema operativo (Linux o Windows Server)</li>
+            <li>Servidor web (Apache, Nginx)</li>
+            <li>Lenguajes: PHP, Python, JavaScript</li>
+        </ul>
+    </section>
+
+    <section id="trabajo">
+        <h2>🔄 Forma de Trabajo</h2>
+        <p>
+            El servidor web recibe solicitudes desde un navegador mediante HTTP o HTTPS.
+            Procesa la petición y envía la respuesta al usuario en forma de páginas web.
+        </p>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 - Proyecto Servidores Web</p>
+</footer>
+
+</body>
+</html>
